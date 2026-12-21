@@ -1,5 +1,7 @@
 ﻿# Valon Car
 
+> **Concept demo.** A self-initiated design and engineering proposal, not affiliated with any real business. Names, prices and copy are placeholders.
+
 Animated single-page site for Valon Car (car rental): fleet by category, an instant price
 estimate that updates with the dates, and a booking-request form. Signature: a road that draws
 itself as you scroll, with an amber dot as the car.
